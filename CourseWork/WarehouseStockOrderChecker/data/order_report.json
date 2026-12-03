@@ -1,0 +1,16 @@
+{
+  "order_count": 1,
+  "order_value": 62.5,
+  "restock_count": 0,
+  "restock_value": 0.0,
+  "transactions": [
+    {
+      "name": "Packing boxes",
+      "quantity": 50,
+      "sku": "WH-1001",
+      "total": 62.5,
+      "type": "order",
+      "unit_price": 1.25
+    }
+  ]
+}

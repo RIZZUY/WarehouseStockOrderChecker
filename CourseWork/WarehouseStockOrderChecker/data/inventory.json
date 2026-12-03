@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "Packing boxes",
+      "reorder_level": 30,
+      "sku": "WH-1001",
+      "stock": 70,
+      "unit_price": 1.25
+    },
+    {
+      "name": "Shipping labels",
+      "reorder_level": 50,
+      "sku": "WH-1003",
+      "stock": 250,
+      "unit_price": 0.12
+    },
+    {
+      "name": "Tape dispensers",
+      "reorder_level": 5,
+      "sku": "WH-1004",
+      "stock": 0,
+      "unit_price": 4.99
+    }
+  ]
+}
